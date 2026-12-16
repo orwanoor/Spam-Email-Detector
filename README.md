@@ -10,7 +10,7 @@ A deep learning text classification project using PyTorch and Streamlit to detec
 
 ## Local Setup & Run Commands
 ```powershell
-cd "C:\Users\GBSTORE\Desktop\Spam Email Detection"
+cd "C:\Users\Desktop\Spam Email Detection"
 pip install -r requirements.txt
 streamlit run app.py
 
