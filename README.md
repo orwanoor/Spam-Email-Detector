@@ -5,6 +5,9 @@ A deep learning text classification project using PyTorch and Streamlit to detec
 ## Dataset Used
 - **UCI SMS Spam Collection** (`spam.csv` placed in the project root during training).
 
+## Demo / Deployed App
+- **Live App:** https://spam-email-detector-6x5pectdmeqmv6gepyqduq.streamlit.app/
+
 ## Local Setup & Run Commands
 ```powershell
 cd "C:\Users\GBSTORE\Desktop\Spam Email Detection"
